@@ -1,0 +1,209 @@
+@* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(6px);
+}
+/* Logo en el navbar */
+.logo {
+  font-family: 'Dancing Script', cursive;  
+  font-size: 32px;   
+  font-weight: 700;
+  color: #000;       
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #c00; /* rojo Porsche al pasar el mouse */
+}
+
+.navbar .menu a {
+  margin-left: 1.5rem;
+  color: white;
+  text-decoration: none;
+}
+.navbar .menu a:hover {
+  text-decoration: underline;
+}
+/* Contenedor de la pestaÃ±a ElÃ©️ctrico */
+#electrico {
+  padding: 80px 40px; /* mÃ¡s aire alrededor */
+  background-color: #f4f4f4;
+}
+
+/* TÃ­tulo principal */
+#electrico h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+/* Grid de tarjetas */
+#electrico .cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  gap: 60px 80px;  /* mÃ¡s espacio entre filas y columnas */
+  max-width: 1100px; 
+  margin: auto;
+  justify-items: center; /* centra cada tarjeta en su columna */
+}
+
+/* Cada tarjeta */
+#electrico .card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  width: 420px;   /* mÃ¡s ancha para que no se vea chiquita */
+}
+
+#electrico .card:hover {
+  transform: translateY(-8px);
+}
+
+/* Imagen del auto */
+#electrico .card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+/* Nombre del auto */
+#electrico .card h3 {
+  margin: 20px;
+  font-size: 22px;
+  color: #000;
+}
+
+/* Precio en azul elÃ©️ctrico */
+#electrico .card .precio {
+  margin: 0 20px 10px;
+  color: #0072e3;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Lista de especificaciones */
+#electrico .card ul {
+  list-style: none;
+  margin: 0 20px 20px;
+  padding: 0;
+}
+#electrico .card ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* BotÃ³n de acciÃ³n */
+#electrico .card .btn {
+  margin: 20px;
+  display: inline-block;
+  padding: 12px 24px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+#electrico .card .btn:hover {
+  background: #333;
+}
+
+/* ðŸ“± Responsive: en mÃ³viles pasa a 1 columna */
+@media (max-width: 768px) {
+  #electrico .cards {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 500px;
+  }
+
+  #electrico .card {
+    width: 100%;
+  }
+}
+
+/* SecciÃ³n extra */
+.extra {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #eee;
+}
+.extra h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.footer-region select {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+
+.footer-social a {
+  display: block;
+  margin-bottom: 10px;
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #c00;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #888;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+}
+
+/* ?? Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-social a {
+    display: inline-block;
+    margin: 0 10px;
+  }
+}

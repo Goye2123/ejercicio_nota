@@ -1,0 +1,137 @@
+@charset "UTF-8";
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  --s: 154px; /* control the size*/
+  --c1: #1d1d1d;
+  --c2: #4e4f51;
+  --c3: #3c3c3c;
+  
+  background:
+    repeating-conic-gradient(from 30deg,#0000 0 120deg,var(--c3) 0 50%) 
+     calc(var(--s)/2) calc(var(--s)*tan(30deg)/2),
+    repeating-conic-gradient(from 30deg,var(--c1) 0 60deg,var(--c2) 0 120deg,var(--c3) 0 50%);
+  background-size: var(--s) calc(var(--s)*tan(30deg));
+}
+#contenedor {
+    width: 1900px;
+    height: 1200px;
+    background-color: #AEAEAE;
+    margin-left: auto;
+    margin-right: auto;
+}
+#contenedor header {
+    width: 1900px;
+    height: 200px;
+    float: left;
+    background-image: url(../img/porsche.jpg);
+}
+#logo {
+    width: 300px;
+    height: 170px;
+    background-color: #FFFFFF;
+    float: left;
+}
+header #logo h1 {
+    text-align: center;
+    line-height: 170px;
+}
+#contenedor header nav {
+    width: 1900px;
+    height: 30px;
+    float: left;
+    background-position: center center;
+    background-color: #190992;
+}
+#espaciador {
+    width: 650px;
+    float: left;
+    background-color: #0D0D0D;
+    height: 30px;
+}
+header nav ul {
+    list-style-type: none;
+}
+nav ul li {
+    width: 200px;
+    height: 30px;
+    float: left;
+    background-color: #0FD0FA;
+    padding-left: 0px;
+    text-align: center;
+    line-height: 30px;
+}
+ul li a {
+    color: #FFFFFF;
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    text-decoration: none;
+}
+ul li a:hover  {
+    color: #000000;
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    text-decoration: none;
+    background-color: #F21014;
+}
+#contenedor #contenedor2 {
+    width: 1700px;
+    height: 800px;
+    float: left;
+}
+#contenedor main {
+    height: 400px;
+    width: 1700px;
+    background-color: #F2D211;
+    float: left;
+}
+#contenedor main article {
+    width: 850px;
+    height: 400px;
+    background-color: #000000;
+    float: left;
+}
+#contenedor main article {
+    width: 850px;
+    height: 400px;
+    background-color: #000000;
+    padding: 10px;
+    float: left;
+}
+#contenedor2 main article {
+    color: #FFFFFF;
+}
+.sec2 {
+    background-color: #EA0C10;
+    width: 1700px;
+    height: 400px;
+    float: left;
+}
+.sec_raza {
+    width: 566.66px;
+    height: 800px;
+    background-color: #79DB7D;
+    float: left;
+}
+#contenedor aside {
+    width: 200px;
+    height: 800px;
+    background-color: #E8710E;
+    float: left;
+}
+#contenedor footer {
+    width: 1900px;
+    height: 200px;
+    background-color: #19E621;
+    float: left;
+}
+.m20 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+@media screen{
+}
